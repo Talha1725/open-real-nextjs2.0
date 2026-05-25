@@ -1,0 +1,1 @@
+export const VerificationAssets = "/assets/Investor-portal/verification/verification-progress.svg"

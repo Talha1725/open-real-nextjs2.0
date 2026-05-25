@@ -1,0 +1,6 @@
+export const kycQueue = "/assets/admin-portal/side-bar/kyc-queue.svg"
+export const kybQueue = "/assets/admin-portal/side-bar/kyb-queue.svg"
+export const opportunityReview = "/assets/admin-portal/side-bar/opportunity-review.svg"
+export const requestMonitor = "/assets/admin-portal/side-bar/request-monitor.svg"
+export const auditLog = "/assets/admin-portal/side-bar/audit-log.svg"
+export const home = "/assets/admin-portal/side-bar/home.svg"

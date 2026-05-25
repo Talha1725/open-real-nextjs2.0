@@ -1,0 +1,9 @@
+export const book = "/assets/Investor-portal/portfolio/book.svg";
+export const briefCase = "/assets/Investor-portal/portfolio/brief-case.svg";
+export const document = "/assets/Investor-portal/portfolio/document.svg";
+export const download = "/assets/Investor-portal/portfolio/download.svg";
+export const instantSupport = "/assets/Investor-portal/portfolio/instant-support.svg";
+export const progress = "/assets/Investor-portal/portfolio/progress.svg";
+export const rightArrow = "/assets/Investor-portal/portfolio/right-arrow.svg";
+export const support = "/assets/Investor-portal/portfolio/support.svg";
+export const tracking = "/assets/Investor-portal/portfolio/tracking.svg";

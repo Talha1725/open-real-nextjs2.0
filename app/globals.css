@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@plugin './hero.ts';
+/* Note: You may need to change the path to fit your project structure  */
+@source '../../node_modules/@heroui/theme/dist/**/*.{js,ts,jsx,tsx}';
+@custom-variant dark (&:is(.dark *));
+
+:root {
+
+  /* Brand */
+  --color-primary: #4A7FC1;
+  --color-primary-hover: #4372B0;
+  --color-primary-active: #3D67A2;
+  --color-primary-green: #4CAF82;
+
+  /* Backgrounds */
+  /* --color-bg-base: #1F2128; change this color when need to change the theme as per tenant */
+  --color-bg-base: #000000;
+  /* Much darker charcoal for background frame */
+  /* --color-bg-card: #3D3D3D; change this color when need to change the theme as per tenant */
+  --color-bg-card: #000000;
+  /* remove this color when need to change the theme as per tenant */
+  --color-bg-surface: #0D0F14;
+  /* Figma Card Charcoal */
+  --color-bg-input: rgba(255, 255, 255, 0.05);
+  /* Figma White 5% */
+  --auth-bg-top: #3F444E;
+  --auth-bg-mid: #3E4144;
+  --auth-bg-base: #3D3F40;
+  --auth-bg-glow: rgba(147, 155, 173, 0.35);
+  --auth-bg-glow-soft: rgba(81, 112, 150, 0.2);
+  --auth-bg-vignette: #3E4144;
+
+  /* Borders */
+  --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-input: rgba(255, 255, 255, 0.2);
+  /* Figma White 20% */
+  --color-border-input-hover: rgba(255, 255, 255, 0.3);
+  --color-border-focused: #5490D8;
+
+  /* Text */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #D0D2D8;
+  --color-text-muted: #888892;
+  --color-text-placeholder: #B8B8B8;
+  --color-text-light-grey: #C3C3C3;
+
+  /* Accents / Glow */
+  --color-glow-10: rgba(74, 127, 193, 0.1);
+  /* #4A7FC1 at 10% */
+  --color-glow-20: rgba(74, 127, 193, 0.2);
+  --color-glow-0: rgba(74, 127, 193, 0);
+
+  /* Status */
+  --color-error: #E05454;
+  --color-success: #3ddc84;
+  --color-warning: #F59E0B;
+  --color-info: #3B82F6;
+
+  /* Chart Colors */
+  --color-chart-1: #4A7FC1;
+  --color-chart-2: #E05454;
+  --color-chart-3: #F0B429;
+  --color-chart-4: #3DDC84;
+
+  /* Font Families */
+  --font-family-base: "Inter", system-ui, sans-serif;
+  --font-family-heading: "Inter", system-ui, sans-serif;
+}
+
+@theme {
+  --font-sans: var(--font-family-base);
+  --font-heading: var(--font-family-heading);
+  --color-background: var(--color-bg-base);
+  --color-foreground: var(--color-text-primary);
+  --color-primary-green: var(--color-primary-green);
+
+  /* Map CSS variables to Tailwind colors */
+  --color-primary-base: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-primary-active: var(--color-primary-active);
+
+  --color-card: var(--color-bg-card);
+  /* remove this color when need to change the theme as per tenant */
+  --color-surface: var(--color-bg-surface);
+  --color-card-tertiary: var(--color-bg-tertiary);
+  --color-input-bg: var(--color-bg-input);
+
+  --color-border-subtle: var(--color-border-subtle);
+  --color-border-input: var(--color-border-input);
+  --color-border-input-hover: var(--color-border-input-hover);
+  --color-border-focus: var(--color-border-focused);
+
+  --color-txt-secondary: var(--color-text-secondary);
+  --color-txt-muted: var(--color-text-muted);
+  --color-txt-placeholder: var(--color-text-placeholder);
+
+  --color-error-base: var(--color-error);
+  --color-success-base: var(--color-success);
+  --color-warning-base: var(--color-warning);
+  --color-info-base: var(--color-info);
+  /* Glow tokens */
+  --color-glow-10: var(--color-glow-10);
+  --color-glow-20: var(--color-glow-20);
+  --color-glow-0: var(--color-glow-0);
+
+  /* Chart tokens */
+  --color-chart-1: var(--color-chart-1);
+  --color-chart-2: var(--color-chart-2);
+  --color-chart-3: var(--color-chart-3);
+  --color-chart-4: var(--color-chart-4);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overscroll-behavior: none;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body {
+  background: black;
+  color: var(--color-text-primary);
+  font-family: "Inter", system-ui, sans-serif;
+  margin: 0;
+  overscroll-behavior: none;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.light-blue-gradient {
+  background: linear-gradient(37deg, var(--color-glow-10), var(--color-glow-0));
+}
+
+/* Native date/datetime inputs: calendar icon visible on dark backgrounds (WebKit/Blink) */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  filter: invert(1);
+  opacity: 0.9;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover,
+input[type="datetime-local"]::-webkit-calendar-picker-indicator:hover {
+  opacity: 1;
+}

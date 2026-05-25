@@ -1,0 +1,10 @@
+services:
+  frontend:
+    build: .
+    container_name: openreal-fe
+    restart: always
+    ports:
+      - "4000:4000"
+    environment:
+      - NODE_ENV=production
+      - NEXT_PUBLIC_API_URL=/api/v1

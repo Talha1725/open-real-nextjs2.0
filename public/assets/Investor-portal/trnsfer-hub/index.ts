@@ -1,0 +1,6 @@
+export const transferHub = "/assets/Investor-portal/trnsfer-hub/transfer-hub.svg"
+export const priorityNotices = "/assets/Investor-portal/trnsfer-hub/priority-notices.svg"
+export const completedTransfer = "/assets/Investor-portal/trnsfer-hub/completed-transfer.svg"
+export const pendingActions = "/assets/Investor-portal/trnsfer-hub/pending-actions.svg"
+export const activeTransfers = "/assets/Investor-portal/trnsfer-hub/active-transfers.svg"
+export const document = "/assets/Investor-portal/trnsfer-hub/document.svg"
